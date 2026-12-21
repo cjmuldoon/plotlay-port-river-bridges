@@ -1,0 +1,223 @@
+{
+ "type": "FeatureCollection",
+ "license": "ODbL 1.0 for the line geometry (OpenStreetMap contributors); CC BY 4.0 for the attributes",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      138.494705,
+      -34.846751
+     ],
+     [
+      138.496995,
+      -34.846269
+     ]
+    ]
+   },
+   "properties": {
+    "name": "1859 Port Bridge",
+    "opened": "1859",
+    "status": "Gone",
+    "kind": "Timber, with a drawbridge",
+    "carries": "Road and foot",
+    "length_m": 216,
+    "clearance_low_m": null,
+    "clearance_high_m": null,
+    "opening_span_m": null,
+    "line_approximate": true,
+    "height_in_3d": null,
+    "story": "The first bridge over the river at the end of St Vincent Street: 216 m of timber with a hand-worked drawbridge 8.5 m wide in the middle. The drawbridge is recorded as used only once. Demolished in 1876.",
+    "sources": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter) https://sahistoryhub.history.sa.gov.au/?p=36399; First Port River bridge (SA Memory, SLSA, archived) https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6431"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      138.494745,
+      -34.846662
+     ],
+     [
+      138.496985,
+      -34.846198
+     ]
+    ]
+   },
+   "properties": {
+    "name": "1878 Jervois Bridge",
+    "opened": "1878",
+    "status": "Gone",
+    "kind": "Swing (hydraulic, steam)",
+    "carries": "Road, rail, then trams",
+    "length_m": 211,
+    "clearance_low_m": null,
+    "clearance_high_m": null,
+    "opening_span_m": null,
+    "line_approximate": true,
+    "height_in_3d": null,
+    "story": "An iron swing bridge, its 600 ton span turned by Armstrong hydraulics. The boilers needed two hours to raise steam and each opening stopped road, rail and foot traffic for up to 15 minutes. The opening gave ships 14.5 m. In use until August 1966; the keeper’s gantry and control box survive.",
+    "sources": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter) https://sahistoryhub.history.sa.gov.au/?p=36399; Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025) https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6434"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      138.497917,
+      -34.850775
+     ],
+     [
+      138.499021,
+      -34.850586
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Rail bridge",
+    "opened": "1911",
+    "status": "Fixed",
+    "kind": "Fixed",
+    "carries": "Rail (Outer Harbor line)",
+    "length_m": 103,
+    "clearance_low_m": null,
+    "clearance_high_m": null,
+    "opening_span_m": null,
+    "line_approximate": false,
+    "height_in_3d": "estimated",
+    "story": "The railway to Lefevre Peninsula moved off Jervois Bridge onto its own bridge 500 m upstream in June 1911. Whether today’s structure is the 1911 bridge is not confirmed. No published clearance: drawn at an estimated height.",
+    "sources": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter) https://sahistoryhub.history.sa.gov.au/?p=36399; Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025) https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6434"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      138.494118,
+      -34.846762
+     ],
+     [
+      138.497628,
+      -34.845976
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Jervois Bridge",
+    "opened": "1969",
+    "status": "Fixed",
+    "kind": "Fixed",
+    "carries": "Road",
+    "length_m": 332,
+    "clearance_low_m": null,
+    "clearance_high_m": null,
+    "opening_span_m": null,
+    "line_approximate": false,
+    "height_in_3d": "estimated",
+    "story": "Sixteen spans of prestressed concrete girders, 340 m long, opened on 28 July 1969. Built fixed because ships no longer needed to reach the Old Port Reach. No published clearance: drawn at an estimated height.",
+    "sources": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter) https://sahistoryhub.history.sa.gov.au/?p=36399; Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025) https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6434; Developing trade and port histories: Port Adelaide, further development (SA Memory, archived) https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=698"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      138.501264,
+      -34.841037
+     ],
+     [
+      138.501979,
+      -34.843246
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Birkenhead Bridge",
+    "opened": "1940",
+    "status": "Opens",
+    "kind": "Bascule, two leaves",
+    "carries": "Road, foot and bike",
+    "length_m": 253,
+    "clearance_low_m": 8.2,
+    "clearance_high_m": 5.4,
+    "opening_span_m": 55.5,
+    "line_approximate": false,
+    "height_in_3d": "published",
+    "story": "Two 360 tonne steel leaves tip up from the middle to leave ships a 30.5 m gap; at the press of a switch they open fully in about a minute. 246 m between abutments, opened on 14 December 1940. Opens on request with two hours’ notice. On the SA Heritage Register.",
+    "sources": "Birkenhead Bridge (SA History Hub, History Trust of SA) https://sahistoryhub.history.sa.gov.au/things/birkenhead-bridge/; Birkenhead Bridge (SA Memory, SLSA, archived) https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6437; Opening the Port River bridges (SA Government, last updated 23 January 2025) https://www.sa.gov.au/topics/boating-and-marine/boat-operators-licences-and-permits/opening-the-port-river-bridges"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      138.505447,
+      -34.837931
+     ],
+     [
+      138.508543,
+      -34.838701
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Tom ‘Diver’ Derrick Bridge",
+    "opened": "2008",
+    "status": "Opens",
+    "kind": "Bascule, one leaf",
+    "carries": "Road (Port River Expressway)",
+    "length_m": 295,
+    "clearance_low_m": 11.4,
+    "clearance_high_m": 8.6,
+    "opening_span_m": 58,
+    "line_approximate": false,
+    "height_in_3d": "published",
+    "story": "The Port River Expressway’s road bridge, about 300 m long. Its 58 m opening span weighs about 2,000 tonnes and leaves a 30 m opening for tall ships. 8.6 m clear at the highest tide; it opens at set times on request with 10 minutes’ notice, in step with the rail bridge beside it.",
+    "sources": "Port River Expressway Stage 2 and 3, Interesting facts (DTEI, page updated 17 Aug 2007, archived) https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3/fact_sheets.html; Port River Expressway Stage 2 and 3 overview (DTEI, archived) https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3.html; Port River Expressway FAQs (DTEI, archived) https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/faqs.html; Opening the Port River bridges (SA Government, last updated 23 January 2025) https://www.sa.gov.au/topics/boating-and-marine/boat-operators-licences-and-permits/opening-the-port-river-bridges; Official opening for new Port bridges (ABC News, 1 Aug 2008) https://www.abc.net.au/news/2008-08-01/official-opening-for-new-port-bridges/460074; Name backdown for new Port bridge (ABC News, 5 Jun 2008) https://www.abc.net.au/news/2008-06-05/name-backdown-for-new-port-bridge/2460684"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      138.504593,
+      -34.835324
+     ],
+     [
+      138.511985,
+      -34.838023
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Mary MacKillop Bridge",
+    "opened": "2008",
+    "status": "Opens",
+    "kind": "Bascule, one leaf",
+    "carries": "Rail (freight, dual gauge)",
+    "length_m": 738,
+    "clearance_low_m": 11.4,
+    "clearance_high_m": 8.6,
+    "opening_span_m": 62,
+    "line_approximate": false,
+    "height_in_3d": "published",
+    "story": "The single track, dual gauge freight rail bridge beside the road bridge. Its 62 m opening span weighs 1,200 tonnes. It opens together with the road bridge: the two are called the Prexy bridges.",
+    "sources": "Port River Expressway Stage 2 and 3, Interesting facts (DTEI, page updated 17 Aug 2007, archived) https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3/fact_sheets.html; Port River Expressway Stage 2 and 3 overview (DTEI, archived) https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3.html; Opening the Port River bridges (SA Government, last updated 23 January 2025) https://www.sa.gov.au/topics/boating-and-marine/boat-operators-licences-and-permits/opening-the-port-river-bridges; Developing trade and port histories: Port Adelaide, further development (SA Memory, archived) https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=698"
+   }
+  }
+ ]
+}

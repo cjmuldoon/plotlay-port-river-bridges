@@ -1,0 +1,53 @@
+{
+ "origin": [
+  -34.842,
+  138.502
+ ],
+ "water": {
+  "level_m": 0,
+  "datum": "lowest astronomical tide (chart datum)",
+  "low_label": "Lowest tide",
+  "high_label": "Highest tide"
+ },
+ "credits": {
+  "bridges": "Facts: SA Government, DTEI, SA History Hub, SA Memory (SLSA). Lines © OpenStreetMap contributors (ODbL)",
+  "clear": "Source: SA Government, Opening the Port River bridges (clearance diagram: HAT 2.8 m above chart datum)"
+ },
+ "charts": {
+  "clear_title": "The most a boat can stand above the water and pass under, bridge shut",
+  "clear_sub": "Metres clear under each opening bridge of the Port River, at the lowest and the highest tide",
+  "time_title": "The Port River: wharves, bridges and where the ships went",
+  "time_sub": "Key dates since 1840",
+  "map_title": "Five bridges cross the Port River at Port Adelaide",
+  "map_sub": "Three open for ships. Two are fixed"
+ },
+ "map_view": {
+  "sq": {
+   "center": [
+    -34.843,
+    138.503
+   ],
+   "zoom": 14.7
+  },
+  "wide": {
+   "center": [
+    -34.8428,
+    138.5035
+   ],
+   "zoom": 14.9
+  }
+ },
+ "headline": {
+  "big": "8.6 m",
+  "line": "The most a boat can stand above the highest tide and pass under the Port River’s newest bridges shut"
+ },
+ "span_km": 2.2,
+ "hat_m": 2.8,
+ "mhws_m": 2.4,
+ "msl_m": 1.3,
+ "pass_m": 29.5,
+ "inner_beam_m": 32.2,
+ "inner_loa_m": 206,
+ "inner_depth_m": 9.3,
+ "outer_depth_m": 14.2
+}

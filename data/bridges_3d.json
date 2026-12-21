@@ -1,0 +1,123 @@
+[
+ {
+  "name": "Rail bridge",
+  "from": [
+   -34.850775,
+   138.497917
+  ],
+  "to": [
+   -34.850586,
+   138.499021
+  ],
+  "kind": "fixed",
+  "carries": "rail",
+  "width_m": 6,
+  "clearance_m": 3.5,
+  "deck_m": 5.0,
+  "pier_every_m": 14,
+  "year": 1911,
+  "note": "Height estimated for the picture: no published clearance.",
+  "source": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter); Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025)"
+ },
+ {
+  "name": "Jervois Bridge",
+  "from": [
+   -34.846762,
+   138.494118
+  ],
+  "to": [
+   -34.845976,
+   138.497628
+  ],
+  "kind": "fixed",
+  "carries": "road",
+  "width_m": 18,
+  "clearance_m": 4.5,
+  "deck_m": 6.0,
+  "pier_every_m": 21,
+  "approach_m": 60,
+  "year": 1969,
+  "note": "Height estimated for the picture: no published clearance.",
+  "source": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter); Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025); Developing trade and port histories: Port Adelaide, further development (SA Memory, archived)"
+ },
+ {
+  "name": "Birkenhead Bridge",
+  "from": [
+   -34.841037,
+   138.501264
+  ],
+  "to": [
+   -34.843246,
+   138.501979
+  ],
+  "kind": "bascule2",
+  "carries": "road",
+  "width_m": 16.2,
+  "clearance_m": 8.2,
+  "deck_m": 9.8,
+  "span_length_m": 55.5,
+  "open_width_m": 30.5,
+  "angle": 78,
+  "pier_every_m": 25,
+  "colour": "#b5523b",
+  "year": 1940,
+  "span_m": 126.4,
+  "source": "Birkenhead Bridge (SA History Hub, History Trust of SA); Birkenhead Bridge (SA Memory, SLSA, archived); Opening the Port River bridges (SA Government, last updated 23 January 2025)"
+ },
+ {
+  "name": "Tom ‘Diver’ Derrick Bridge",
+  "from": [
+   -34.837931,
+   138.505447
+  ],
+  "to": [
+   -34.838701,
+   138.508543
+  ],
+  "kind": "bascule",
+  "carries": "road",
+  "width_m": 22,
+  "clearance_m": 11.4,
+  "deck_m": 13.6,
+  "span_length_m": 58,
+  "open_width_m": 30,
+  "angle": 80,
+  "pier_every_m": 36,
+  "approach_m": 90,
+  "colour": "#b5523b",
+  "year": 2008,
+  "span_at": [
+   -34.838263,
+   138.506862
+  ],
+  "source": "Port River Expressway Stage 2 and 3, Interesting facts (DTEI, page updated 17 Aug 2007, archived); Port River Expressway Stage 2 and 3 overview (DTEI, archived); Port River Expressway FAQs (DTEI, archived); Opening the Port River bridges (SA Government, last updated 23 January 2025); Official opening for new Port bridges (ABC News, 1 Aug 2008); Name backdown for new Port bridge (ABC News, 5 Jun 20"
+ },
+ {
+  "name": "Mary MacKillop Bridge",
+  "from": [
+   -34.835324,
+   138.504593
+  ],
+  "to": [
+   -34.838023,
+   138.511985
+  ],
+  "kind": "bascule",
+  "carries": "rail",
+  "width_m": 7,
+  "clearance_m": 11.4,
+  "deck_m": 13.4,
+  "span_length_m": 62,
+  "open_width_m": 30,
+  "angle": 80,
+  "pier_every_m": 32,
+  "approach_m": 160,
+  "colour": "#b5523b",
+  "year": 2008,
+  "span_at": [
+   -34.837878,
+   138.506989
+  ],
+  "source": "Port River Expressway Stage 2 and 3, Interesting facts (DTEI, page updated 17 Aug 2007, archived); Port River Expressway Stage 2 and 3 overview (DTEI, archived); Opening the Port River bridges (SA Government, last updated 23 January 2025); Developing trade and port histories: Port Adelaide, further development (SA Memory, archived)"
+ }
+]

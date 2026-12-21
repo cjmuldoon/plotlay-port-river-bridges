@@ -1,0 +1,296 @@
+{
+ "events": [
+  {
+   "year": 1840,
+   "date": "1840-10-14",
+   "title": "The new port opens on Gawler Reach",
+   "short": "New port opens",
+   "at": null,
+   "text": "The South Australian Company’s McLaren Wharf and the Government wharf open on 14 October 1840, replacing the first landing place far up the river that had earned the name Port Misery.",
+   "sources": [
+    {
+     "title": "Developing trade and port histories: Port Adelaide (SA Memory, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=622"
+    }
+   ]
+  },
+  {
+   "year": 1855,
+   "date": "1855",
+   "title": "Hart’s Mill is completed",
+   "short": "Hart’s Mill",
+   "at": [
+    -34.84435,
+    138.49892
+   ],
+   "text": "John Hart’s flour mill beside the river, milling from 1855 to 1980. Now on the SA Heritage Register.",
+   "sources": [
+    {
+     "title": "SA Heritage Places (DataSA, CC BY; zip License.txt says CC BY 3.0 AU)",
+     "url": "https://data.sa.gov.au/data/dataset/sa-heritage-places"
+    }
+   ]
+  },
+  {
+   "year": 1857,
+   "date": "1857",
+   "title": "The first steam dredge",
+   "short": "First steam dredge",
+   "at": null,
+   "text": "A newly bought steam dredge removes 60,000 tons of silt from the harbour.",
+   "sources": [
+    {
+     "title": "Developing trade and port histories: Port Adelaide (SA Memory, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=622"
+    }
+   ]
+  },
+  {
+   "year": 1859,
+   "date": "1859-01",
+   "title": "The first bridge to Lefevre Peninsula",
+   "short": "First bridge",
+   "at": [
+    -34.84651,
+    138.49585
+   ],
+   "text": "The first bridge over the river at the end of St Vincent Street: 216 m of timber with a hand-worked drawbridge 8.5 m wide in the middle. The drawbridge is recorded as used only once. Demolished in 1876.",
+   "sources": [
+    {
+     "title": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter)",
+     "url": "https://sahistoryhub.history.sa.gov.au/?p=36399"
+    },
+    {
+     "title": "First Port River bridge (SA Memory, SLSA, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6431"
+    }
+   ]
+  },
+  {
+   "year": 1878,
+   "date": "1878-02-07",
+   "title": "Jervois Bridge opens: an iron swing bridge",
+   "short": "Jervois swing bridge",
+   "at": [
+    -34.84643,
+    138.495865
+   ],
+   "text": "An iron swing bridge, its 600 ton span turned by Armstrong hydraulics. The boilers needed two hours to raise steam and each opening stopped road, rail and foot traffic for up to 15 minutes. The opening gave ships 14.5 m. In use until August 1966; the keeper’s gantry and control box survive.",
+   "sources": [
+    {
+     "title": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter)",
+     "url": "https://sahistoryhub.history.sa.gov.au/?p=36399"
+    },
+    {
+     "title": "Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6434"
+    }
+   ]
+  },
+  {
+   "year": 1908,
+   "date": "1908-01-16",
+   "title": "Outer Harbor opens",
+   "short": "Outer Harbor",
+   "at": [
+    -34.7795,
+    138.481
+   ],
+   "text": "275 m of wharf and a channel 60 m wide and 10 m deep, near the river mouth. Today Outer Harbor takes ships up to 350 m long, in a channel kept 14.2 m deep. Position approximate.",
+   "sources": [
+    {
+     "title": "Developing trade and port histories: Port Adelaide, recent times (SA Memory, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=699"
+    },
+    {
+     "title": "Port Adelaide (Flinders Ports)",
+     "url": "https://www.flindersports.com.au/port-adelaide/"
+    }
+   ]
+  },
+  {
+   "year": 1911,
+   "date": "1911-06",
+   "title": "The railway moves to its own bridge",
+   "short": "Rail bridge",
+   "at": [
+    -34.85068,
+    138.498469
+   ],
+   "text": "The railway to Lefevre Peninsula moved off Jervois Bridge onto its own bridge 500 m upstream in June 1911. Whether today’s structure is the 1911 bridge is not confirmed. No published clearance: drawn at an estimated height.",
+   "sources": [
+    {
+     "title": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter)",
+     "url": "https://sahistoryhub.history.sa.gov.au/?p=36399"
+    },
+    {
+     "title": "Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6434"
+    }
+   ]
+  },
+  {
+   "year": 1940,
+   "date": "1940-12-14",
+   "title": "Birkenhead Bridge opens",
+   "short": "Birkenhead Bridge",
+   "at": [
+    -34.842141,
+    138.501621
+   ],
+   "text": "Two 360 tonne steel leaves tip up from the middle to leave ships a 30.5 m gap; at the press of a switch they open fully in about a minute. 246 m between abutments, opened on 14 December 1940. Opens on request with two hours’ notice. On the SA Heritage Register.",
+   "sources": [
+    {
+     "title": "Birkenhead Bridge (SA History Hub, History Trust of SA)",
+     "url": "https://sahistoryhub.history.sa.gov.au/things/birkenhead-bridge/"
+    },
+    {
+     "title": "Birkenhead Bridge (SA Memory, SLSA, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6437"
+    },
+    {
+     "title": "Opening the Port River bridges (SA Government, last updated 23 January 2025)",
+     "url": "https://www.sa.gov.au/topics/boating-and-marine/boat-operators-licences-and-permits/opening-the-port-river-bridges"
+    }
+   ]
+  },
+  {
+   "year": 1950,
+   "date": "1950",
+   "title": "Third busiest port in Australia",
+   "short": "Busiest year",
+   "at": null,
+   "text": "Berths for 41 ships along 6 km of wharves.",
+   "sources": [
+    {
+     "title": "Developing trade and port histories: Port Adelaide, further development (SA Memory, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=698"
+    }
+   ]
+  },
+  {
+   "year": 1969,
+   "date": "1969-07-28",
+   "title": "A fixed Jervois Bridge replaces the swing bridge",
+   "short": "Jervois Bridge, fixed",
+   "at": [
+    -34.846369,
+    138.495873
+   ],
+   "text": "Sixteen spans of prestressed concrete girders, 340 m long, opened on 28 July 1969. Built fixed because ships no longer needed to reach the Old Port Reach. No published clearance: drawn at an estimated height.",
+   "sources": [
+    {
+     "title": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter)",
+     "url": "https://sahistoryhub.history.sa.gov.au/?p=36399"
+    },
+    {
+     "title": "Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6434"
+    },
+    {
+     "title": "Developing trade and port histories: Port Adelaide, further development (SA Memory, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=698"
+    }
+   ]
+  },
+  {
+   "year": 1972,
+   "date": "1972",
+   "title": "Container terminal at Outer Harbor",
+   "short": "Containers",
+   "at": null,
+   "text": "The Outer Harbor container terminal is built for $8.7 million; Adelaide’s first container gantry crane follows in March 1977.",
+   "sources": [
+    {
+     "title": "No. 2 Dock heritage assessment, SA Heritage Register place 26478 (Swanbury Penglase Architects)",
+     "url": "https://data.environment.sa.gov.au/Content/Publications/26478_Assessment.pdf"
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "date": "2001-10",
+   "title": "Flinders Ports takes over the port",
+   "short": "Flinders Ports",
+   "at": null,
+   "text": "Port operations pass to a private consortium, Flinders Ports.",
+   "sources": [
+    {
+     "title": "Developing trade and port histories: Port Adelaide, recent times (SA Memory, archived)",
+     "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=699"
+    },
+    {
+     "title": "No. 2 Dock heritage assessment, SA Heritage Register place 26478 (Swanbury Penglase Architects)",
+     "url": "https://data.environment.sa.gov.au/Content/Publications/26478_Assessment.pdf"
+    }
+   ]
+  },
+  {
+   "year": 2008,
+   "date": "2008-08-01",
+   "title": "The Port River Expressway’s opening bridges",
+   "short": "Expressway bridges",
+   "at": [
+    -34.838316,
+    138.506995
+   ],
+   "text": "The Tom ‘Diver’ Derrick road bridge and the Mary MacKillop rail bridge open together, between Docks 1 and 2: $178 million for both. Each has one leaf that lifts to leave a 30 m gap.",
+   "sources": [
+    {
+     "title": "Port River Expressway Stage 2 and 3, Interesting facts (DTEI, page updated 17 Aug 2007, archived)",
+     "url": "https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3/fact_sheets.html"
+    },
+    {
+     "title": "Port River Expressway Stage 2 and 3 overview (DTEI, archived)",
+     "url": "https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3.html"
+    },
+    {
+     "title": "Official opening for new Port bridges (ABC News, 1 Aug 2008)",
+     "url": "https://www.abc.net.au/news/2008-08-01/official-opening-for-new-port-bridges/460074"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "date": "2017",
+   "title": "Dock One building begins",
+   "short": "Dock One",
+   "at": [
+    -34.8407,
+    138.5099
+   ],
+   "text": "Homes on the old dock’s waterfront, part of the Our Port renewal launched in 2012. The first residents move in during 2020.",
+   "sources": [
+    {
+     "title": "Jetty style bridge to enhance connectivity at the Port (Renewal SA, 4 Aug 2023)",
+     "url": "https://renewalsa.sa.gov.au/news/jetty-style-bridge-to-enhance-connectivity-at-the-port"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "date": "2025",
+   "title": "A footbridge at Dock One",
+   "short": "Dock One footbridge",
+   "at": [
+    -34.84111,
+    138.50747
+   ],
+   "text": "Ityamaiitpinna Waadlakatha (King Rodney Bridge), an 80 m fixed footbridge across the western end of Dock One.",
+   "sources": [
+    {
+     "title": "Jetty style bridge to enhance connectivity at the Port (Renewal SA, 4 Aug 2023)",
+     "url": "https://renewalsa.sa.gov.au/news/jetty-style-bridge-to-enhance-connectivity-at-the-port"
+    },
+    {
+     "title": "Construction on Dock One bridge to start mid year (Renewal SA, 8 Apr 2024)",
+     "url": "https://renewalsa.sa.gov.au/news/construction-on-dock-one-bridge-to-start-mid-year-latest-stage-selling-fast"
+    },
+    {
+     "title": "Dock One Bridge Open! (Dock One developer site, undated)",
+     "url": "https://dockone.com.au/news/dock-one-bridge-open/"
+    }
+   ]
+  }
+ ]
+}

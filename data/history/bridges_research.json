@@ -1,0 +1,724 @@
+{
+  "meta": {
+    "compiled": "2026-12-21",
+    "scope": "Crossings of the Port River (Port Adelaide, South Australia) from Jervois Bridge downstream to the Port River Expressway bridges, past and present, plus the Dock One footbridge. Dock and creek bridges and North Arm bridges are listed separately and are not river crossings.",
+    "order": "Upstream (south-west, Old Port Reach end) to downstream (north, toward Outer Harbor)",
+    "coordinate_note": "WGS84 lat/lng, 5 decimals. 'osm' = centre of the OpenStreetMap way (Overpass API, 21 Dec 2026). 'sahr' = point in the SA Heritage Places dataset (DataSA, CC BY). Positions of demolished bridges are approximate and marked so.",
+    "datum_note": "Clearances on the SA Government bridge page are at Highest Astronomical Tide (HAT); its diagram labels 'HAT 2.8m' and 'CHART DATUM 0.0m', so 'low tide' clearances are above chart datum (LAT). Flinders Ports depths are below LAT. The LAT to AHD offset at Port Adelaide is UNCONFIRMED.",
+    "unconfirmed_marker": "Any field set to the string \"unconfirmed\" was not found in a source checked for this file."
+  },
+  "sources": {
+    "SAGOV_BRIDGES": {
+      "title": "Opening the Port River bridges (SA Government, last updated 23 January 2025)",
+      "url": "https://www.sa.gov.au/topics/boating-and-marine/boat-operators-licences-and-permits/opening-the-port-river-bridges"
+    },
+    "DTEI_FACTS": {
+      "title": "Port River Expressway Stage 2 and 3, Interesting facts (DTEI, page updated 17 Aug 2007, archived)",
+      "url": "https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3/fact_sheets.html"
+    },
+    "DTEI_STAGE23": {
+      "title": "Port River Expressway Stage 2 and 3 overview (DTEI, archived)",
+      "url": "https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/stage_2_and_3.html"
+    },
+    "DTEI_FAQ": {
+      "title": "Port River Expressway FAQs (DTEI, archived)",
+      "url": "https://web.archive.org/web/2008/http://www.dtei.sa.gov.au/infrastructure/port_river_expressway/content/faqs.html"
+    },
+    "ABC_OPEN_2008": {
+      "title": "Official opening for new Port bridges (ABC News, 1 Aug 2008)",
+      "url": "https://www.abc.net.au/news/2008-08-01/official-opening-for-new-port-bridges/460074"
+    },
+    "ABC_NAME_2008": {
+      "title": "Name backdown for new Port bridge (ABC News, 5 Jun 2008)",
+      "url": "https://www.abc.net.au/news/2008-06-05/name-backdown-for-new-port-bridge/2460684"
+    },
+    "HUB_JERVOIS": {
+      "title": "Jervois Bridge (SA History Hub, History Trust of SA, James Hunter)",
+      "url": "https://sahistoryhub.history.sa.gov.au/?p=36399"
+    },
+    "HUB_BIRKENHEAD": {
+      "title": "Birkenhead Bridge (SA History Hub, History Trust of SA)",
+      "url": "https://sahistoryhub.history.sa.gov.au/things/birkenhead-bridge/"
+    },
+    "SAM_JERVOIS": {
+      "title": "Old Jervois Bridge (SA Memory, SLSA, page modified 5 Sep 2008, archived; SA Memory closed Oct 2025)",
+      "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6434"
+    },
+    "SAM_FIRST": {
+      "title": "First Port River bridge (SA Memory, SLSA, archived)",
+      "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6431"
+    },
+    "SAM_BIRKENHEAD": {
+      "title": "Birkenhead Bridge (SA Memory, SLSA, archived)",
+      "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?c=6437"
+    },
+    "SAM_PORT_U622": {
+      "title": "Developing trade and port histories: Port Adelaide (SA Memory, archived)",
+      "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=622"
+    },
+    "SAM_PORT_U698": {
+      "title": "Developing trade and port histories: Port Adelaide, further development (SA Memory, archived)",
+      "url": "https://web.archive.org/web/2024/https://www.samemory.sa.gov.au/site/page.cfm?u=698"
+    },
+    "WIKI_JERVOIS": {
+      "title": "Jervois Bridge (Wikipedia, pointer only)",
+      "url": "https://en.wikipedia.org/wiki/Jervois_Bridge"
+    },
+    "WIKI_BIRKENHEAD": {
+      "title": "Birkenhead Bridge (Wikipedia, pointer only)",
+      "url": "https://en.wikipedia.org/wiki/Birkenhead_Bridge"
+    },
+    "WIKI_MACKILLOP": {
+      "title": "Mary MacKillop Bridge (Wikipedia, pointer only)",
+      "url": "https://en.wikipedia.org/wiki/Mary_MacKillop_Bridge"
+    },
+    "WIKI_DERRICK": {
+      "title": "Tom 'Diver' Derrick Bridge (Wikipedia, pointer only)",
+      "url": "https://en.wikipedia.org/wiki/Tom_%27Diver%27_Derrick_Bridge"
+    },
+    "EA_RAIL": {
+      "title": "Port Adelaide Rail Bridge (Engineering Heritage Australia wiki; page behind a bot challenge, read via search excerpt only)",
+      "url": "https://heritage.engineersaustralia.org.au/wiki/Place:Port_Adelaide_Rail_Bridge"
+    },
+    "SAHR_DATA": {
+      "title": "SA Heritage Places (DataSA, CC BY; zip License.txt says CC BY 3.0 AU)",
+      "url": "https://data.sa.gov.au/data/dataset/sa-heritage-places"
+    },
+    "RENEWAL_2023": {
+      "title": "Jetty style bridge to enhance connectivity at the Port (Renewal SA, 4 Aug 2023)",
+      "url": "https://renewalsa.sa.gov.au/news/jetty-style-bridge-to-enhance-connectivity-at-the-port"
+    },
+    "RENEWAL_2024": {
+      "title": "Construction on Dock One bridge to start mid year (Renewal SA, 8 Apr 2024)",
+      "url": "https://renewalsa.sa.gov.au/news/construction-on-dock-one-bridge-to-start-mid-year-latest-stage-selling-fast"
+    },
+    "DOCKONE_OPEN": {
+      "title": "Dock One Bridge Open! (Dock One developer site, undated)",
+      "url": "https://dockone.com.au/news/dock-one-bridge-open/"
+    },
+    "DOCK2_ASSESS": {
+      "title": "No. 2 Dock heritage assessment, SA Heritage Register place 26478 (Swanbury Penglase Architects)",
+      "url": "https://data.environment.sa.gov.au/Content/Publications/26478_Assessment.pdf"
+    },
+    "PORTADELAIDE_ORG": {
+      "title": "Bridges of the Port Adelaide River (portadelaide.org, community site; secondary)",
+      "url": "https://www.portadelaide.org/port-adelaide-bridges/"
+    }
+  },
+  "bridges": [
+    {
+      "id": "port-bridge-1859",
+      "name_official": "Port Adelaide and Lefevre's Peninsula Bridge",
+      "name_common": "The Port Bridge",
+      "status": "demolished",
+      "crosses": "Port River (Old Port Reach), continuation of St Vincent Street",
+      "carries": "road and pedestrians",
+      "opened": "early 1859 (completed January 1859)",
+      "closed_or_demolished": "demolished 1876 (replaced by a temporary bridge)",
+      "type": "timber trestle with a central drawbridge (hand-powered)",
+      "mechanism": "hand-powered central drawbridge; SA Memory says the drawbridge 'was used on only one occasion'",
+      "length_m": {
+        "values": [
+          "216 (708 ft)",
+          "219 (719 ft)"
+        ],
+        "note": "sources differ"
+      },
+      "width": {
+        "values": [
+          "10 ft (3 m)",
+          "18 ft"
+        ],
+        "note": "sources differ"
+      },
+      "navigation_opening_m": 8.5,
+      "clearance_closed": "unconfirmed",
+      "builder": "C.A. Perry (Kensington)",
+      "cost": "unconfirmed (government built it provided GBP 1500 came from local subscription)",
+      "heritage": "none (demolished)",
+      "lat": null,
+      "lng": null,
+      "coord_note": "near the 1878 Jervois Bridge site at the end of St Vincent Street; exact position unconfirmed",
+      "evidence": [
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "had a length and width of 708 feet (216 metres) and 10 feet (3 metres), respectively."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "When fully elevated, the drawbridge allowed passage for vessels as wide as 28 feet (8.5 metres)."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "Kensington-based builder CA Perry was responsible for assembling the bridge."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "Opened in early 1859, the structure was officially christened the 'Port Adelaide and Lefevre's Peninsula Bridge'"
+        },
+        {
+          "source": "SAM_FIRST",
+          "quote": "It was 719 feet long and 18 feet wide with a central drawbridge and was constructed of Western Australian jarrah and Tasmanian stringybark. Within months repairs were required, and the central drawbridge was used on only one occasion."
+        },
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "hand-powered central drawbridge mechanism"
+        }
+      ]
+    },
+    {
+      "id": "temporary-bridge-1876",
+      "name_official": "unconfirmed",
+      "name_common": "Temporary bridge",
+      "status": "demolished",
+      "crosses": "Port River at the end of St Vincent Street",
+      "carries": "road (and a test train crossed the new bridge works, see Jervois)",
+      "opened": "1876",
+      "closed_or_demolished": "1878",
+      "type": "unconfirmed",
+      "evidence": [
+        {
+          "source": "SAM_JERVOIS",
+          "quote": "in fact a temporary bridge needed to be built, as the construction work on the approaches to the bridge made the old bridge unsafe. Once the temporary bridge was in place the old Port Bridge was demolished."
+        },
+        {
+          "source": "PORTADELAIDE_ORG",
+          "quote": "Temporary Bridge (1876-1878) ... Replaced the timber Port Bridge."
+        }
+      ]
+    },
+    {
+      "id": "jervois-1878",
+      "name_official": "Jervois Bridge",
+      "name_common": "Jervois swing bridge; old Jervois Bridge",
+      "status": "demolished; bridge-keeper's gantry and control box survive",
+      "crosses": "Port River, St Vincent Street (Port Adelaide) to Hart Street (Glanville/Semaphore side)",
+      "carries": "road, rail (Semaphore line until June 1911), footpaths both sides; electric tram from April 1917; double-deck trolleybuses after the 1937 gantry raise; also water and gas mains to Lefevre Peninsula",
+      "opened": "7 February 1878 (official opening by Governor Sir William Jervois); traffic from 3 January 1878",
+      "construction_start": {
+        "values": [
+          "July 1875",
+          "April 1875"
+        ],
+        "note": "History Hub says July 1875, SA Memory says April 1875"
+      },
+      "closed_or_demolished": "in use until August 1966; demolished after the 1969 bridge opened (exact demolition date unconfirmed)",
+      "last_opened": "unconfirmed (one search summary gave 26 August 1966; not confirmed in a primary source)",
+      "type": "iron swing bridge (centre swing span)",
+      "mechanism": "hydraulic mechanism by Sir William Armstrong & Co. of Newcastle-on-Tyne; steam boilers needed at least two hours to raise steam; road, rail and pedestrian traffic stopped for up to 15 minutes per opening",
+      "length_m": {
+        "values": [
+          "97.5 (320 ft between abutments)",
+          "211 (693 ft overall)"
+        ],
+        "note": "History Hub 320 ft between abutments; SA Memory 693 ft long. Possibly abutment span vs overall length with approaches; unresolved"
+      },
+      "swing_section": "163 ft (SA Memory)",
+      "swing_span_weight": "about 600 tons",
+      "navigation_opening_m": 14.5,
+      "navigation_opening_note": "47 ft 6 in (14.5 m) per History Hub; 47 ft per SA Memory",
+      "width": "38 ft (11.6 m) max per History Hub; 56 ft per SA Memory (sources differ)",
+      "clearance_closed": "unconfirmed (the 16 ft figure is road headroom under the bridge-keeper's gantry, not water clearance)",
+      "builder": "ironwork by Westwood, Baillie & Co. (England); hydraulics by Sir William Armstrong & Co.",
+      "cost": "GBP 65,000 final (estimate GBP 36,300)",
+      "heritage": "Remnant (gantry and control box) has an Engineers Australia Historic Engineering Marker, unveiled 16 October 1994",
+      "operator_history": "South Australian Railways, then the Harbours Board from December 1924 (Wikipedia citing The Register 12 Dec 1924)",
+      "lat": -34.8462,
+      "lng": 138.4967,
+      "coord_note": "approximate: the 1969 bridge was built a short distance upstream of the 1878 line, so the 1878 bridge lay within about 100 m of this point; exact line unconfirmed",
+      "evidence": [
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "Construction commenced in July 1875 with the placement of Jarrah support piles"
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "The new bridge was fabricated from iron components manufactured by English company Westwood, Baillie & Co."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "A hydraulic mechanism designed by Sir William Armstrong & Co. of Newcastle-on-Tyne rotated the swing span"
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "When rotated to the 'open' position, the swing span created a void measuring 47 feet, 6 inches (14.5 metres)"
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "In terms of overall length, the new bridge measured 320 feet (97.5 metres) between abutments."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "Its maximum width was 38 feet (11.6 metres)."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "An official opening ceremony for the new bridge took place on 7 February 1878"
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "Although originally estimated to cost £36 300, the bridge's final price tag (£65 000) was nearly twice that amount."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "required a minimum of two hours for its boilers to build sufficient steam to move it."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "This resulted in the bridge being closed to pedestrian, road and rail traffic for up to 15 minutes at a time."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "In June 1911, the railway line to Lefevre Peninsula shifted 500 metres upstream"
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "An electric tramway was installed on the footprint of the former train line in April 1917"
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "Despite its poor overall condition, the original Jervois Bridge remained in use until August 1966"
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "unveiled in a ceremony on 16 October 1994."
+        },
+        {
+          "source": "SAM_JERVOIS",
+          "quote": "The Jervois bridge was 693 feet long with a swing section of 163 feet which provided a shipping channel 47 feet wide. The bridge was 56 feet wide with two footpaths, and room for rail and road transport."
+        },
+        {
+          "source": "SAM_JERVOIS",
+          "quote": "The bridge-keeper's gallery straddled the centre of the bridge, providing a clearance of 16 feet for the traffic below; the wooden octagonal control box was added to the gantry in 1880."
+        },
+        {
+          "source": "WIKI_JERVOIS",
+          "quote": "Operation passed from the South Australian Railways to the Harbours Board in December 1924 (citing The Register, 12 December 1924, p. 14)"
+        }
+      ]
+    },
+    {
+      "id": "jervois-1969",
+      "name_official": "Jervois Bridge",
+      "status": "in use",
+      "crosses": "Port River, St Vincent Street to Hart Street",
+      "carries": "road, 4 lanes (Wikipedia infobox); footpaths unconfirmed",
+      "opened": "28 July 1969",
+      "type": "fixed, prestressed concrete girders, 16 spans",
+      "opens": false,
+      "length_m": 340,
+      "clearance_closed": "unconfirmed (no source found, checked 21 Dec 2026)",
+      "navigation_note": "Built fixed because shipping no longer needed to reach the Old Port Reach",
+      "builder": "unconfirmed",
+      "designer": "unconfirmed",
+      "cost": "unconfirmed",
+      "heritage": "not listed (not in SA Heritage Places dataset under Port Adelaide Enfield)",
+      "lat": -34.84624,
+      "lng": 138.49674,
+      "coord_source": "osm way 785868208 (bridge:name=Jervois Bridge)",
+      "evidence": [
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "assembled from sixteen spans of pre-stressed concrete girders with a combined overall length of 340 metres."
+        },
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "The new Jervois Bridge officially opened on 28 July 1969"
+        },
+        {
+          "source": "SAM_JERVOIS",
+          "quote": "As there was now no demand for access by shipping to the Old Port Reach, the new bridge was a fixed bridge, and carried road traffic only."
+        },
+        {
+          "source": "SAM_PORT_U698",
+          "quote": "in 1969 a new Jervois Bridge, replaced the original swing bridge which had operated since 1878. The new bridge was fixed however as there was no longer the need for shipping to proceed further upriver."
+        }
+      ],
+      "deck_height": "unconfirmed"
+    },
+    {
+      "id": "port-river-rail-bridge-1911",
+      "name_official": "unconfirmed (Engineering Heritage Australia calls it 'Port Adelaide Rail Bridge'; portadelaide.org 'Railway Bridge')",
+      "status": "a rail bridge is in use at this crossing; whether today's structure is the 1911 bridge is unconfirmed",
+      "crosses": "Port River, about 500 m upstream (south) of Jervois Bridge",
+      "carries": "Outer Harbor railway line (originally the Semaphore/Largs line diverted off Jervois Bridge); water and gas mains were moved onto it from Jervois Bridge",
+      "opened": {
+        "values": [
+          "June 1911",
+          "1916"
+        ],
+        "note": "History Hub and Engineering Heritage Australia (search excerpt) say June 1911; SA Memory says 'a bridge built further up the river in 1916'. The 1916 date may be the Port Adelaide viaduct (local heritage item 3043 'Railway Bridge & Viaduct')"
+      },
+      "type": "fixed (no opening span found in any source)",
+      "authority": "Port Adelaide, Glanville and Largs Additional Railway Act 1908 (per Engineering Heritage Australia, search excerpt)",
+      "builder": "piles and pile caps by the South Australian Reinforced Concrete Company; girders by J. Beny of Adelaide (Engineering Heritage Australia, search excerpt only, page not readable directly)",
+      "length_m": "unconfirmed",
+      "clearance_closed": "unconfirmed (no source found, checked 21 Dec 2026)",
+      "heritage": "unconfirmed (the viaduct, item 3043, is a Local heritage place)",
+      "lat": -34.8507,
+      "lng": 138.49847,
+      "coord_source": "osm ways 54034550/54034567 (railway bridge, 'Outer Harbor Line', inside the Port River water polygon)",
+      "evidence": [
+        {
+          "source": "HUB_JERVOIS",
+          "quote": "In June 1911, the railway line to Lefevre Peninsula shifted 500 metres upstream"
+        },
+        {
+          "source": "SAM_JERVOIS",
+          "quote": "Rail services were carried by a bridge built further up the river in 1916."
+        },
+        {
+          "source": "EA_RAIL",
+          "quote": "(search excerpt) the Port Adelaide, Glanville and Largs Additional Railway Act (1908) ... included the provision of a bridge over the Port River"
+        }
+      ],
+      "deck_height": "unconfirmed"
+    },
+    {
+      "id": "birkenhead-1940",
+      "name_official": "Birkenhead Bridge",
+      "status": "in use; opens on request",
+      "crosses": "Port River (Gawler Reach), Nelson Street (Port Adelaide) to Victoria Road (Birkenhead)",
+      "carries": "road: 4 lanes as built; since early 2014, 2 traffic lanes with two lanes converted to enlarged pedestrian and bike paths",
+      "opened": "14 December 1940 (officially opened by Governor Barclay-Harvey)",
+      "authority": "Act 2315 of 1936",
+      "type": "double-leaf (twin) bascule",
+      "opens": true,
+      "mechanism": "electric; History Hub: 'twin 40-horsepower electric engines'; SA Memory: 'four 40hp electric motors' (sources differ); each leaf about 360 tonnes; 5 tons of pig-iron ballast",
+      "opening_time": "'opened to its maximum extent in approximately one minute' (History Hub); full cycle time including traffic stop unconfirmed",
+      "operation_today": "Closed by default, opened on request with at least 2 hours notice (1800 018 313 or VHF 68, call sign 'Birkenhead Bridge'); weekdays 6:00 am to 11:00 pm; weekends and public holidays 9:30 am to 6:30 pm (10:30 pm in daylight saving); remotely operated by the Traffic Management Centre",
+      "openings_per_year": "unconfirmed",
+      "length_m": 246,
+      "length_note": "807 ft (246 m) between abutments (History Hub); 808 ft (SA Memory)",
+      "opening_span_m": 55.5,
+      "navigation_opening_m": {
+        "values": [
+          "30.5 (100 ft gap when opened, History Hub)",
+          "about 29.5 (navigation pass, SA Government diagram)"
+        ]
+      },
+      "clearance_closed_m": 5.4,
+      "clearance_datum": "HAT",
+      "clearance_low_tide_m": 8.2,
+      "clearance_low_tide_note": "above chart datum (LAT): diagram labels 'CHART DATUM 0.0m' and 'HAT 2.8m'",
+      "width": "53 ft (SA Memory); 16 m (Wikipedia infobox, uncited)",
+      "foundations": "458 hardwood piles, each 40 ft (12.2 m) long",
+      "builder": "Adelaide Constructions Ltd (contract after tenders closed January 1938); steelwork by Perry Engineering (Wikipedia citing The Argus 8 Feb 1938)",
+      "designer": "unconfirmed (P.J. McMahon is named as chief engineer on the job in History Hub, not as designer)",
+      "cost": "unconfirmed",
+      "later_works": "timber road deck replaced with fibre reinforced polymer about 2020 (Wikipedia citing DPTI project page; not checked directly)",
+      "heritage": "SA Heritage Register place 2949, 'Birkenhead Bridge [Metal Double Bascule]', State, registered 4 March 1993",
+      "first_claims": "History Hub: 'Its double-bascule design was the first erected in Australia.' (claim, not independently checked)",
+      "lat": -34.84219,
+      "lng": 138.5016,
+      "coord_source": "sahr point, heritage no. 2949 (OSM Nelson Street bridge way 173113913 centre -34.84214, 138.50162)",
+      "evidence": [
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "As completed, the Birkenhead Bridge measures 807 feet (246 metres) between abutments"
+        },
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "The central opening span is 182 feet (55.5 metres) long and powered by twin 40-horsepower electric engines."
+        },
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "When opened, the bridge creates a gap 100 feet (30.5 metres) wide through which river traffic may pass."
+        },
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "At the press of a switch, the bridge can be opened to its maximum extent in approximately one minute."
+        },
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "The span's concrete support structure rested atop 458 hardwood piles, each measuring 40 feet (12.2 metres) in length."
+        },
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "Governor Barclay-Harvey officially opened Birkenhead Bridge on 14 December 1940."
+        },
+        {
+          "source": "HUB_BIRKENHEAD",
+          "quote": "In early 2014, two of the span's lanes were converted into enlarged pedestrian and bike paths"
+        },
+        {
+          "source": "SAM_BIRKENHEAD",
+          "quote": "Built in 1940, the Birkenhead Bridge is a twin bascule span bridge ... each 360 tonne leaf to tilt upwards to allow ships through."
+        },
+        {
+          "source": "SAM_BIRKENHEAD",
+          "quote": "The bridge is 808 feet long and has a width of 53 feet. It carries four lanes of traffic with footpaths both sides. The centre opening span is 182 feet long."
+        },
+        {
+          "source": "SAM_BIRKENHEAD",
+          "quote": "The bascules are operated by four 40hp electric motors."
+        },
+        {
+          "source": "SAGOV_BRIDGES",
+          "quote": "Birkenhead bridge: 5.4 m at HAT (diagram: 8.2 m at low tide); navigation pass about 29.5 m (diagram); 2 hours notice; weekdays 6:00 am to 11:00 pm; weekends and public holidays 9:30 am to 6:30 pm, or 10:30 pm in daylight saving (paraphrase of page)"
+        },
+        {
+          "source": "SAHR_DATA",
+          "quote": "2949 | Birkenhead Bridge [Metal Double Bascule] | BIRKENHEAD | State | REG 1993/03/04"
+        }
+      ]
+    },
+    {
+      "id": "dock-one-footbridge",
+      "name_official": "Ityamaiitpinna Waadlakatha (King Rodney Bridge)",
+      "name_common": "Dock One footbridge / Dock One pedestrian bridge",
+      "status": "open (opening date unconfirmed)",
+      "crosses": "water at the western (river) end of Dock One, linking Dock One North with the Port Approach and the heritage centre. Renewal SA calls it 'a river crossing'; the architect's page says 'Spanning the Port River'. It is not a crossing to Lefevre Peninsula.",
+      "carries": "pedestrians and cyclists; 3 m wide",
+      "opened": "unconfirmed (target May 2025; earlier target end of 2024; OSM way added 12 July 2025)",
+      "type": "fixed, low-profile 'folded span' footbridge (no opening span found)",
+      "opens": false,
+      "length_m": 80,
+      "length_note": "80 m per Renewal SA; the OSM way measures about 88 m including landings",
+      "clearance_closed": "unconfirmed",
+      "builder": "BluBuilt (design and construct); piling by Maritime Constructions; architect Grieve Gillet Anderson",
+      "funding": "Renewal SA and Kite Projects jointly; cost unconfirmed (InDaily headline calls it a '$5 million' footbridge, not checked)",
+      "owner": "Renewal SA (search excerpt)",
+      "lat": -34.84111,
+      "lng": 138.50747,
+      "coord_source": "osm way 1414227710 (footway bridge), midpoint",
+      "evidence": [
+        {
+          "source": "RENEWAL_2023",
+          "quote": "A river crossing is essential to connect Dock One and Port Approach."
+        },
+        {
+          "source": "RENEWAL_2023",
+          "quote": "The 80m bridge ... to be located at the western end of Dock One ... The bridge is expected to be completed by May 2025."
+        },
+        {
+          "source": "RENEWAL_2024",
+          "quote": "The 80-metre-long bridge ... Largs North-based BluBuilt is designing and building the bridge."
+        },
+        {
+          "source": "DOCKONE_OPEN",
+          "quote": "Ityamaiitpinna Waadlakatha (King Rodney Bridge) ... links Dock One North directly with the heart of Port Adelaide's heritage maritime precinct."
+        }
+      ]
+    },
+    {
+      "id": "tom-diver-derrick-2008",
+      "name_official": "Tom 'Diver' Derrick Bridge",
+      "name_earlier": "planned as the 'Power Bridge' (DTEI fact sheet 2007); renamed after a community campaign (ABC, 5 June 2008)",
+      "status": "in use; opens at set times on request",
+      "crosses": "Port River between Docks 1 and 2, Francis Street (east) to Victoria Road (west)",
+      "carries": "Port River Expressway road, 4 lanes, plus a shared pedestrian and cycle path; gazetted Road Train and B-Double route; designed for over-dimensional loads 7 m wide and 7.5 m high",
+      "opened": "1 August 2008 (official opening by Premier Mike Rann); vehicles from Sunday 3 August 2008",
+      "type": "single-leaf bascule",
+      "opens": true,
+      "mechanism": "unconfirmed in detail (bascule 'see-saw' action; operating machinery designed for wind to 145 km/h; backup power and manual opening mechanisms)",
+      "opening_time": "planned minimum opening of five minutes including safety checks (2006 FAQ); current cycle time unconfirmed",
+      "operation_today": "At least 10 minutes notice (1800 018 313 or VHF 68, call sign 'Prexy Bridges'). Weekdays 6:00 to 6:15 am and 7:00 to 7:15 pm; weekends and public holidays 10:00 to 10:15 am, 3:00 to 3:15 pm and 6:00 to 6:15 pm, plus 10 pm in daylight saving. Temperature limits (forecast max 38 C or below: morning and evening; above 38 C: morning only; after three days above 40 C no opening until overnight below 25 C and forecast 35 C or below; BoM West Terrace). Wind must be below 40 km/h. Remotely operated by the Traffic Management Centre.",
+      "openings_per_year": "unconfirmed",
+      "length_m": 300,
+      "length_note": "'approximately 300 metres in length with eight fixed spans' (DTEI); Wikipedia infobox 303 m",
+      "opening_span_m": 58,
+      "opening_span_weight_t": 2000,
+      "navigation_opening_m": {
+        "values": [
+          "30 (DTEI design: 'a 30 metre opening')",
+          "about 29.5 (navigation pass, SA Government diagram)"
+        ]
+      },
+      "clearance_closed_m": 8.6,
+      "clearance_datum": "HAT",
+      "clearance_low_tide_m": 11.4,
+      "clearance_design_note": "'ten metres clearance to Mean Sea Level (approximately eight metres above high water)' (DTEI)",
+      "builder": "Abigroup Contractors Pty Ltd (design, construct and maintain; contract early July 2005)",
+      "cost": "AUD 178 million for Stages 2 and 3 together (road and rail bridges), state and federal (AusLink)",
+      "heritage": "none",
+      "lat": -34.83826,
+      "lng": 138.50687,
+      "coord_source": "osm ways 742774529/742774530 (bridge=movable, Port River Expressway), centre of opening span",
+      "evidence": [
+        {
+          "source": "DTEI_FACTS",
+          "quote": "a four-lane road bridge approximately 300 metres in length with eight fixed spans"
+        },
+        {
+          "source": "DTEI_FACTS",
+          "quote": "ten metres clearance to Mean Sea Level (approximately eight metres above high water) to allow tourist boats and smaller vessels unlimited passage"
+        },
+        {
+          "source": "DTEI_FACTS",
+          "quote": "opening spans to provide a 30 metre opening to allow tall ships and larger vessels passage"
+        },
+        {
+          "source": "DTEI_FACTS",
+          "quote": "the opening span of the road bridge is 58 metres long and weighs approximately 2000 tonnes"
+        },
+        {
+          "source": "DTEI_FACTS",
+          "quote": "the road bridge of the Port River Expressway will be known as the 'Power Bridge'."
+        },
+        {
+          "source": "DTEI_STAGE23",
+          "quote": "Abigroup Contractors Pty Ltd was awarded the contract to design, construct and maintain the road and rail bridges across the Port River in early July 2005. Funding of $178 million for Stages 2 and 3"
+        },
+        {
+          "source": "DTEI_FAQ",
+          "quote": "The road bridge is designed to be an over-dimensional route and cater for vehicles with dimensions seven metres wide and 7.5 metres high."
+        },
+        {
+          "source": "DTEI_FAQ",
+          "quote": "initial investigations indicate that the minimum bridge opening time will be five minutes."
+        },
+        {
+          "source": "ABC_OPEN_2008",
+          "quote": "There has been an official opening of the new Port River bridges in Adelaide's north-west. ... $178 million"
+        },
+        {
+          "source": "ABC_NAME_2008",
+          "quote": "the Power bridge (original name) ... will honour Thomas 'Diver' Derrick"
+        },
+        {
+          "source": "SAGOV_BRIDGES",
+          "quote": "Prexy bridges: 8.6 m at HAT (diagram: 11.4 m at low tide); navigation pass about 29.5 m (diagram); 10 minutes notice; call sign 'Prexy Bridges' (paraphrase of page)"
+        },
+        {
+          "source": "SAM_PORT_U698",
+          "quote": "The road bridge for the Port River Expressway was opened for traffic 3 August 2008; the parallel rail bridge opened earlier in May 2008."
+        }
+      ],
+      "leaves": 1,
+      "hinge_bank": "unconfirmed",
+      "clearance_low_tide_note": "11.4 m above chart datum (LAT), per the SA Government diagram"
+    },
+    {
+      "id": "mary-mackillop-2008",
+      "name_official": "Mary MacKillop Bridge",
+      "status": "in use; opens together with the road bridge ('Prexy Bridges')",
+      "crosses": "Port River, north (downstream) of the road bridge, between Docks 1 and 2",
+      "carries": "single track, dual gauge (1435 and 1600 mm) freight railway, the Dry Creek to Port Adelaide line toward Outer Harbor",
+      "opened": {
+        "values": [
+          "1 August 2008 (official opening with the road bridge)",
+          "May 2008 (SA Memory: 'the parallel rail bridge opened earlier in May 2008')"
+        ]
+      },
+      "type": "single-leaf bascule (rail)",
+      "opens": true,
+      "length_m": {
+        "values": [
+          "about 1000 ('approximately one kilometre in length with 23 fixed spans', DTEI 2007 design)",
+          "770 (Wikipedia infobox, uncited)"
+        ]
+      },
+      "opening_span_m": 62,
+      "opening_span_weight_t": 1200,
+      "navigation_opening_m": "about 29.5 (SA Government diagram, shared with the road bridge); 30 m design",
+      "clearance_closed_m": 8.6,
+      "clearance_datum": "HAT",
+      "clearance_note": "SA Government page gives one figure for the 'Prexy bridges'; a separate rail bridge figure was not found",
+      "builder": "Abigroup Contractors Pty Ltd",
+      "cost": "within the AUD 178 million for Stages 2 and 3",
+      "naming": "named for Mary MacKillop, beatified 1995 (DTEI 2007). Renaming after her 2010 canonisation: unconfirmed",
+      "heritage": "none",
+      "lat": -34.83788,
+      "lng": 138.50699,
+      "coord_source": "osm way 742774532 (railway, bridge=movable)",
+      "evidence": [
+        {
+          "source": "DTEI_FACTS",
+          "quote": "a single track, dual gauge rail bridge approximately one kilometre in length with 23 fixed spans"
+        },
+        {
+          "source": "DTEI_FACTS",
+          "quote": "the rail bridge opening span weighs 1200 tonnes and is 62 metres long"
+        },
+        {
+          "source": "DTEI_FACTS",
+          "quote": "The rail bridge will be named the 'Mary MacKillop Bridge' in honour of Mary Mackillop ... beatified by Pope John Paul II in 1995."
+        },
+        {
+          "source": "DTEI_STAGE23",
+          "quote": "Stage 3 consists of a single track, dual gauge opening rail bridge across the Port River, north of the road bridge"
+        },
+        {
+          "source": "WIKI_MACKILLOP",
+          "quote": "Total length 770 metres (infobox; pointer only)"
+        }
+      ],
+      "leaves": 1,
+      "hinge_bank": "unconfirmed",
+      "clearance_low_tide_note": "11.4 m above chart datum (LAT), per the SA Government diagram"
+    }
+  ],
+  "dock_and_creek_bridges_not_river_crossings": [
+    {
+      "name": "Custom House Bridge",
+      "dates": "1840-1851",
+      "crossed": "tidal creek between McLaren and Queen's Wharves",
+      "source": "PORTADELAIDE_ORG; SAM_PORT_U622",
+      "quote": "The first of these was the bridge across the tidal creek between McLaren and Queen's Wharves: the creek was filled in following a series of accidents and the bridge done away with."
+    },
+    {
+      "name": "Tam O'Shanter Bridge",
+      "dates": "1851-1857",
+      "crossed": "Company's Basin (now No. 1 Dock)",
+      "source": "PORTADELAIDE_ORG",
+      "status": "secondary source only"
+    },
+    {
+      "name": "South Australian Company's swing bridge",
+      "dates": "opened 1858 (Register 10 Aug 1858), replaced 1883",
+      "crossed": "creek/basin between McLaren Wharf and Levi's Wharf",
+      "source": "SAM_PORT_U622",
+      "quote": "This bridge was opened in 1858, replacing a temporary structure."
+    },
+    {
+      "name": "Fisher Bridge",
+      "dates": "opened 1880",
+      "type": "American-designed truss swing bridge, worked by two men",
+      "crossed": "extended South Australian Company Basin",
+      "source": "SAM_PORT_U622",
+      "quote": "The Fisher Bridge was opened in 1880: it was an American designed 'truss' swing bridge, but easily operated by just two men."
+    },
+    {
+      "name": "Robinson Bridge",
+      "dates": "opened 27 October 1883 (Register); removed 1935 (portadelaide.org)",
+      "type": "swing",
+      "crossed": "entrance to the Company Basin (No. 1 Dock)",
+      "source": "SAM_PORT_U622",
+      "quote": "In 1883 the first bridge at the entrance to the Company Basin was replaced with a new swing bridge."
+    },
+    {
+      "name": "Tucker Bridge",
+      "dates": "completed April 1892",
+      "crossed": "Coal-Shed Creek (later No. 2 Dock)",
+      "source": "DOCK2_ASSESS",
+      "quote": "The bridge was completed in April 1892 and named the Tucker"
+    }
+  ],
+  "north_arm_and_other_nearby": [
+    {
+      "name": "North Arm Road Bridge (1857)",
+      "status": "southern abutment remains, SA Heritage Register place 2972 (State, registered 11 Apr 1996)",
+      "lat": -34.82586,
+      "lng": 138.52572,
+      "source": "SAHR_DATA"
+    },
+    {
+      "name": "Torrens Island Bridge (1963-1965) and Garden Island Bridge (1965)",
+      "status": "unconfirmed; listed only by the community site portadelaide.org; cross the North Arm, not the Port River",
+      "source": "PORTADELAIDE_ORG"
+    }
+  ],
+  "tide_at_bridges": {
+    "HAT_above_LAT_m": 2.8,
+    "MHWS_above_LAT_m": 2.4,
+    "MHWN_above_LAT_m": 1.3,
+    "MSL_above_CD_m_outer_harbor_gauge": 1.313,
+    "LAT_to_AHD": "unconfirmed",
+    "sources": [
+      "SAGOV_BRIDGES diagram https://www.sa.gov.au/__data/assets/image/0005/21695/Port_river_bridge_clearances.jpg",
+      "https://www.flindersports.com.au/port-adelaide/",
+      "https://www.bom.gov.au/ntc/IDO70000/IDO70000_61600_SLD.shtml"
+    ]
+  }
+}
