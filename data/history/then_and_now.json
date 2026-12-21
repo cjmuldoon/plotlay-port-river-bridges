@@ -1,0 +1,173 @@
+[
+ {
+  "text": "Birkenhead Bridge opened in December 1940 and is in both pictures.",
+  "years": "1940",
+  "lat": -34.84215,
+  "lng": 138.50159,
+  "position_from": "OpenStreetMap relation 3618334 'Birkenhead Bridge' (centre)",
+  "kind": "kept",
+  "source_url": "https://sahistoryhub.history.sa.gov.au/things/birkenhead-bridge/",
+  "quote": "Governor Barclay-Harvey officially opened Birkenhead Bridge on 14 December 1940. ... Its double-bascule design was the first erected in Australia."
+ },
+ {
+  "text": "Jervois Bridge: the 1878 swing bridge was replaced by a new bridge in 1969.",
+  "years": "1878; 1969",
+  "lat": -34.84666,
+  "lng": 138.49518,
+  "position_from": "OpenStreetMap way 23145341 (Hart Street, bridge:name 'Jervois Bridge'), the 1969 bridge. The 1878 bridge stood a short distance downstream; its exact line is not mapped",
+  "kind": "changed",
+  "source_url": "https://sahistoryhub.history.sa.gov.au/?p=36399",
+  "quote": "An official opening ceremony for the new bridge took place on 7 February 1878 ... The Jervois Bridge was the first to employ a swing mechanism in Australia ... The new Jervois Bridge officially opened on 28 July 1969 ... The new bridge was constructed on an alignment a short distance upstream from its predecessor"
+ },
+ {
+  "text": "Twin road and rail bridges for the Port River Expressway opened in 2008.",
+  "years": "2008",
+  "lat": -34.83829,
+  "lng": 138.50685,
+  "position_from": "OpenStreetMap way 742774529 (Port River Expressway, bridge=movable); the rail bridge is way 742774532 at -34.83788, 138.50699",
+  "kind": "new",
+  "source_url": "https://www.abc.net.au/news/2008-08-01/official-opening-for-new-port-bridges/460074",
+  "quote": "There has been an official opening of the new Port River bridges in Adelaide's north-west. ... It took three years to complete the twin road and rail bridges, at a cost of $178 million."
+ },
+ {
+  "text": "The lighthouse arrived here in 1986; in 1949 it stood on South Neptune Island.",
+  "years": "1869; 1901; 1986",
+  "lat": -34.84247,
+  "lng": 138.50421,
+  "position_from": "OpenStreetMap way 103232738 (man_made=lighthouse)",
+  "kind": "new",
+  "source_url": "https://lighthouses.org.au/sa/port-adelaide-lighthouse/",
+  "quote": "First lit in 1869 near the mouth of the Port River ... The tower was dismantled and re-erected at South Neptune Island in 1901 ... the lighthouse was erected on its current site near the end of Commercial Road in 1986"
+ },
+ {
+  "text": "Queen's Wharf's 1800s sheds were coming down; Cargo Shed No. 1 followed in 1953.",
+  "years": "1948-1953",
+  "lat": -34.8428,
+  "lng": 138.5031,
+  "position_from": "Approximate from description: waterfront on North Parade just west of the lighthouse at the end of Commercial Road (heritage assessment lists the shed on North Parade; OpenStreetMap shows a North Parade car park and wharf here)",
+  "kind": "changed",
+  "source_url": "https://data.environment.sa.gov.au/Content/Publications/26461_Assessment.pdf",
+  "quote": "by 1948 they turned their attention to Queen's Wharf (since renamed by the Board to Berth No.1). Demolition of the nineteenth century sheds and the 'verandah' type timber wharfs began ready to make way for a modern concrete wharf and modern transit shed ... Cargo Shed No.1 was completed in 1953"
+ },
+ {
+  "text": "Around 1950 cargo sheds lined the wharves; most were demolished after containers.",
+  "years": "1950s; 1972",
+  "lat": -34.84234,
+  "lng": 138.50599,
+  "position_from": "OpenStreetMap way 182515542 (McLaren Parade), beside McLaren Wharf; stands for the Inner Harbor wharves generally",
+  "kind": "gone",
+  "source_url": "https://data.environment.sa.gov.au/Content/Publications/26461_Assessment.pdf",
+  "quote": "by the beginning of the 1950s Port Adelaide was the third busiest port in Australia. Large, open span sheds, such as Shed No.1, lined the Inner Harbor wharves to hold goods in transit. After the move to container loading, many of the wharves and associated sheds became obsolete and have since been demolished."
+ },
+ {
+  "text": "The 1972 container terminal went to Outer Harbor; the Inner Harbour languished.",
+  "years": "1972",
+  "lat": -34.8405,
+  "lng": 138.5075,
+  "position_from": "Approximate: middle of the Inner Harbour reach between McLaren Wharf and Dock One (no single feature)",
+  "kind": "changed",
+  "source_url": "https://data.environment.sa.gov.au/Content/Publications/26461_Assessment.pdf",
+  "quote": "It was not until 1972 that Outer Harbor was deepened and the container terminal built at a cost of $8.7 million and Adelaide's first gantry crane of the type required by container vessels was installed in March 1977 that the trend began to reverse. Meanwhile the inner harbour languished."
+ },
+ {
+  "text": "Hart's Mill milled flour here from 1855 to 1980.",
+  "years": "1855-1980",
+  "lat": -34.84435,
+  "lng": 138.49892,
+  "position_from": "OpenStreetMap way 214214586 (building 'Hart's Mill')",
+  "kind": "kept",
+  "source_url": "https://sahistoryhub.history.sa.gov.au/places/harts-mill-complex/",
+  "quote": "a 125-year period between 1855 and 1980"
+ },
+ {
+  "text": "Dock One's waterfront was approved for 750 new homes in 2018.",
+  "years": "2018",
+  "lat": -34.84005,
+  "lng": 138.50945,
+  "position_from": "OpenStreetMap way 688076392 ('Dock One Development')",
+  "kind": "new",
+  "source_url": "https://renewalsa.sa.gov.au/news/first-stages-of-port-adelaides-dock-one-redevelopment-approved",
+  "quote": "making way for 750 new homes and generating in excess of $200 million in private investment"
+ },
+ {
+  "text": "The 1864 clipper City of Adelaide came to Port Adelaide in 2014.",
+  "years": "1864; 2014",
+  "lat": -34.83746,
+  "lng": 138.50847,
+  "position_from": "OpenStreetMap node 4639796783 ('Clipper Ship City of Adelaide'); may predate the ship's June 2024 move onto land at Dock 2",
+  "kind": "new",
+  "source_url": "https://www.cityofadelaide.org.au/history",
+  "quote": "Purpose built in Sunderland, UK in 1864, to carry passengers and cargo ... brought to Port Adelaide in 2014 ... Dock 2, Honey St, Port Adelaide"
+ },
+ {
+  "text": "From 1984 the Maritime Museum took over the old bond store and sheds.",
+  "years": "1984-1986",
+  "lat": -34.84315,
+  "lng": 138.50625,
+  "position_from": "OpenStreetMap node 1162866688 ('South Australian Maritime Museum', Lipson Street)",
+  "kind": "changed",
+  "source_url": "https://data.environment.sa.gov.au/Content/Publications/26461_Assessment.pdf",
+  "quote": "In1984, to coincide with the upcoming Jubilee celebrations of the South Australian colony in 1986, the South Australian Maritime Museum took over Cargo Shed No.1 as well as several other sites across the historic inner harbour, including a stone-built bond store and a timber sail maker's loft."
+ },
+ {
+  "text": "Port Dock station closed in 1981; part of it is now the railway museum.",
+  "years": "1981; 2024",
+  "lat": -34.84606,
+  "lng": 138.50891,
+  "position_from": "OpenStreetMap relation 18112159 ('National Rail Museum')",
+  "kind": "changed",
+  "source_url": "https://www.railwaygazette.com/passenger/port-adelaides-port-dock-station-reopens-after-43-years/67428.article",
+  "quote": "it closed in September 1981 with people using the Outer Harbor line instead ... Part of the site is now the National Railway Museum ... has reopened after 43 years"
+ },
+ {
+  "text": "Today dolphins are watched in the Inner Harbor; boat tours run on the river.",
+  "years": "today",
+  "lat": -34.84215,
+  "lng": 138.50433,
+  "position_from": "OpenStreetMap node 1162879020 ('Dolphin Cruises', ferry terminal) by the lighthouse",
+  "kind": "new",
+  "source_url": "https://www.parks.sa.gov.au/find_a_park/browse_by_region/adelaide/adelaide-dolphin-sanctuary",
+  "quote": "During the colder months dolphins are often found around areas of the Inner Port. ... This 3.5km loop trail around Port Adelaide's Inner Harbor is a hotspot for spotting dolphins."
+ },
+ {
+  "text": "In 1949 wharf sheds and rail sidings stood on the west bank north of the Jervois Bridge.",
+  "years": "1949",
+  "lat": -34.8458,
+  "lng": 138.4952,
+  "position_from": "Read off the 1949 DEW aerial photograph as lined up in Plotlay: sheds behind a wharf with boats moored, rail sidings north of them",
+  "kind": "changed",
+  "source_url": "https://data.sa.gov.au/data/dataset/aerial-imagery-greater-adelaide-1949",
+  "quote": "(the photograph itself: DEW Aerial Imagery 1949, CC BY 4.0)"
+ },
+ {
+  "text": "Edgewater, beside the Edgewater Marina south of the Jervois Bridge, was the first stage of Newport Quays, complete by 2007.",
+  "years": "2007",
+  "lat": -34.8483,
+  "lng": 138.4953,
+  "position_from": "The middle of the Edgewater buildings in OpenStreetMap (apartments and villas on Wirra Drive, Yeltu Court, Kudlyo Close and Parri Crescent), New Port",
+  "kind": "new",
+  "source_url": "https://renewalsa.sa.gov.au/projects/port-adelaide/",
+  "sources": [
+   "https://renewalsa.sa.gov.au/projects/port-adelaide/",
+   "https://webberaustralia.com.au/node/48",
+   "https://en.wikipedia.org/wiki/New_Port,_South_Australia",
+   "https://www.ratemyagent.com.au/property/a3-edgewater-marina-1-wirra-drive-new-port-sa-5015-4rd77"
+  ],
+  "quote": "Renewal SA: 'The Port Adelaide Precinct Plan including the Newport Quays, Dock One and Fletchers Slip developments has facilitated construction of new homes.' Webber Australia: stage one, Edgewater, 61 townhouse villas and three apartment buildings with 126 apartments. Wikipedia (New Port): by 2007 stage one was complete. Listing: Edgewater Marina, 1 Wirra Drive, on the southern side of the Jervois Bridge.",
+  "not_used": "A home count: 187 (61 villas, 126 apartments) is the architect's figure; no SA Government or Renewal SA count found, so the label gives none."
+ },
+ {
+  "text": "In 1949 the river bank where Edgewater now stands was open ground and tidal flats, between the railway and the river, with one factory by the Jervois Bridge.",
+  "years": "1949",
+  "lat": -34.8483,
+  "lng": 138.4953,
+  "position_from": "The same place as the Edgewater fact: the middle of today's Edgewater buildings, read on the 1949 photograph lined up on the map",
+  "kind": "old",
+  "source_url": "https://data.sa.gov.au/data/dataset/aerial-imagery-greater-adelaide-1949",
+  "sources": [
+   "https://data.sa.gov.au/data/dataset/aerial-imagery-greater-adelaide-1949"
+  ],
+  "quote": "Read from the 1949 aerial photograph itself (DEW, CC BY 4.0): between the Outer Harbor railway and the river, south of the old Jervois Bridge, scrub, bare sand and a tidal inlet, with one factory building beside the bridge and no houses.",
+  "not_used": "What the factory made: not named on the photograph, so the label does not say."
+ }
+]

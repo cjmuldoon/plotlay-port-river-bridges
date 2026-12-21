@@ -103,6 +103,26 @@
     "PORTADELAIDE_ORG": {
       "title": "Bridges of the Port Adelaide River (portadelaide.org, community site; secondary)",
       "url": "https://www.portadelaide.org/port-adelaide-bridges/"
+    },
+    "AWM_DERRICK": {
+      "title": "Lieutenant Thomas Currie Derrick VC DCM (Australian War Memorial)",
+      "url": "https://www.awm.gov.au/collection/C2786279"
+    },
+    "AWM_DERRICK_50": {
+      "title": "Fifty Australians: Tom Derrick (Australian War Memorial)",
+      "url": "https://www.awm.gov.au/visit/exhibitions/fiftyaustralians/14"
+    },
+    "RENEWAL_PORT": {
+      "title": "Port Adelaide (Renewal SA project page)",
+      "url": "https://renewalsa.sa.gov.au/projects/port-adelaide/"
+    },
+    "WEBBER_NQ": {
+      "title": "Newport Quays, Edgewater and Marina Cove (Webber Australia portfolio)",
+      "url": "https://webberaustralia.com.au/node/48"
+    },
+    "WIKI_NEWPORT": {
+      "title": "New Port, South Australia (Wikipedia, pointer only)",
+      "url": "https://en.wikipedia.org/wiki/New_Port,_South_Australia"
     }
   },
   "bridges": [
@@ -720,5 +740,61 @@
       "https://www.flindersports.com.au/port-adelaide/",
       "https://www.bom.gov.au/ntc/IDO70000/IDO70000_61600_SLD.shtml"
     ]
+  },
+  "factoids": {
+    "note": "Short history lines for the video's bridge beats (pass 5, 22 Dec 2026), each checked against the source named.",
+    "jervois": {
+      "text": "Named for Governor Sir William Jervois, who opened Australia's first swing bridge here in 1878 (closed 1966)",
+      "sources": [
+        "HUB_JERVOIS"
+      ],
+      "quotes": [
+        "...Sir William F.D. Jervois, for whom the span was named.",
+        "An official opening ceremony for the new bridge took place on 7 February 1878",
+        "The Jervois Bridge was the first to employ a swing mechanism in Australia.",
+        "remained in use until August 1966, when it was officially closed",
+        "constructed on an alignment a short distance upstream from its predecessor"
+      ],
+      "dropped": "'the original Port River bridge': the 1878 bridge replaced the Port Bridge of 1859 (SA History Hub), so it was not the first bridge over the river."
+    },
+    "derrick": {
+      "text": "The road bridge honours Tom 'Diver' Derrick, Adelaide-born, Victoria Cross 1943",
+      "sources": [
+        "AWM_DERRICK",
+        "AWM_DERRICK_50",
+        "ABC_NAME_2008",
+        "ABC_OPEN_2008"
+      ],
+      "quotes": [
+        "Thomas Derrick was born on 20 March 1914 in Adelaide.",
+        "the battle at Sattelberg, New Guinea on 23 November 1943",
+        "Premier Mike Rann performed the official proceedings. (1 August 2008)"
+      ],
+      "note": "The AWM gives his death as 24 May 1945 on one page and the day after 22 May on another, so only 1945 is used."
+    },
+    "mackillop": {
+      "text": "the rail bridge, Mary MacKillop",
+      "sources": [
+        "ABC_NAME_2008",
+        "PORTADELAIDE_ORG",
+        "WIKI_MACKILLOP"
+      ],
+      "quotes": [
+        "The other bridge takes the name of former mother superior-general, Mary MacKillop. (ABC)",
+        "a bascule bridge that carries the Dry Creek-Port Adelaide railway line over the Port River (Port Adelaide Historical Society)"
+      ]
+    },
+    "birkenhead": {
+      "text": "Australia’s first double-bascule bridge, opened 14 December 1940; ferries crossed before",
+      "sources": [
+        "HUB_BIRKENHEAD"
+      ],
+      "quotes": [
+        "Governor Barclay-Harvey officially opened Birkenhead Bridge on 14 December 1940.",
+        "Its double-bascule design was the first erected in Australia.",
+        "plied by oar-driven and motorised ferries (from 1840)"
+      ],
+      "dropped": "Where the name Birkenhead comes from: no source read confirms it (SLSA Manning place names gives no origin)."
+    }
   }
 }

@@ -12,6 +12,14 @@ the tide, made in [Plotlay](https://www.getplotlay.com/showcase/port-river-bridg
   Bridge 8.2 m and 5.4 m (SA Government). The highest astronomical tide is 2.8 m above chart datum at the bridges.
 - **Jervois Bridge** swung open from 1878 to 1966 and was rebuilt fixed in 1969, because ships no longer needed the
   river above it.
+- **Names and firsts.** The road bridge honours Tom 'Diver' Derrick, born in Adelaide, Victoria Cross 1943; the rail
+  bridge is named for Mary MacKillop. Birkenhead Bridge, opened on 14 December 1940, was Australia's first
+  double-bascule bridge; ferries crossed there from 1840. The first Jervois Bridge, opened by Governor Sir William
+  Jervois on 7 February 1878, was Australia's first swing bridge. Each with its sources and quotes in
+  `data/history/bridges_research.json` (`factoids`).
+- **New Port, 1949 and today.** On the 1949 aerial photograph the river bank south of the Jervois Bridge is open ground
+  and tidal flats with one factory; Edgewater, the first stage of Newport Quays, stood there by 2007 (Renewal SA,
+  Webber Australia). The places shown in the then and now views are in `data/history/then_and_now.json`.
 - **History.** 15 dated events, each with its sources, in `data/history/`.
 
 Open the [example in Plotlay](https://app.plotlay.io/?example=port-river-bridges) (no account needed): the bridges in
@@ -29,6 +37,7 @@ Open the [example in Plotlay](https://app.plotlay.io/?example=port-river-bridges
 | `data/vessels.csv` | Example boats 4 to 12 m tall against each opening bridge at three levels of the tide |
 | `data/river_line.geojson` | The river's centre line from the Inner Harbour to Outer Harbor |
 | `data/history/` | `events.csv` and `history.json` (one event a row with its sources), `facts.md` and `bridges_research.json` (every figure with its source and quote, and what could not be confirmed) |
+| `data/history/then_and_now.json` | Each place labelled in the then and now views, what it was and is, and its sources |
 | `data/maps/aerial1949.json` | The 1949 aerial photograph cuts and their corners |
 | `data/numbers.json` | The headline numbers and labels |
 | `python/port_river_bridges.ipynb` | Works the headline numbers out again from the files |
