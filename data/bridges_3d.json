@@ -59,7 +59,7 @@
   "open_width_m": 30.5,
   "angle": 78,
   "pier_every_m": 25,
-  "colour": "#b5523b",
+  "colour": "#d24a1e",
   "year": 1940,
   "span_m": 126.4,
   "source": "Birkenhead Bridge (SA History Hub, History Trust of SA); Birkenhead Bridge (SA Memory, SLSA, archived); Opening the Port River bridges (SA Government, last updated 23 January 2025)"
@@ -84,7 +84,7 @@
   "angle": 80,
   "pier_every_m": 36,
   "approach_m": 90,
-  "colour": "#b5523b",
+  "colour": "#d24a1e",
   "year": 2008,
   "span_at": [
    -34.838263,
@@ -112,7 +112,7 @@
   "angle": 80,
   "pier_every_m": 32,
   "approach_m": 160,
-  "colour": "#b5523b",
+  "colour": "#d24a1e",
   "year": 2008,
   "span_at": [
    -34.837878,

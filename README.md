@@ -15,9 +15,9 @@ the tide, made in [Plotlay](https://www.getplotlay.com/showcase/port-river-bridg
 - **History.** 15 dated events, each with its sources, in `data/history/`.
 
 Open the [example in Plotlay](https://app.plotlay.io/?example=port-river-bridges) (no account needed): the bridges in
-3D opening and shutting, the 1949 aerial photographs lined up on today's map, saved views and a narrated tour.
+3D opening and shutting over the river in its channel, a boat 10 m tall waiting below the road bridge, the 1949 aerial photographs lined up on today's map, saved views and a narrated tour.
 
-![The expressway bridges open in Plotlay's 3D view](visuals/3d_prexy_open.jpg)
+![At the highest tide a boat 10 m tall waits below the Tom 'Diver' Derrick Bridge, in Plotlay's 3D view](visuals/3d_tide_high.jpg)
 
 ## What is here
 
@@ -45,6 +45,8 @@ Open the [example in Plotlay](https://app.plotlay.io/?example=port-river-bridges
 - Deck depths, ramps and the widths of bridges without a published width are drawn, not measured. Which bank each
   expressway bridge's leaf is hinged on is not in the sources.
 - The gone bridges are drawn where Jervois Bridge stands at their recorded lengths; their exact lines are not known.
+- In 3D the banks are drawn 3.5 m above chart datum everywhere, an estimate for the picture: the wharves' real heights
+  vary and are not published. The boat is a picture of a boat 10 m tall, not a particular vessel.
 - Not for navigation.
 
 ## Sources and licences

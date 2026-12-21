@@ -32,15 +32,15 @@ BR = [
     dict(id='birkenhead-1940', short='Birkenhead Bridge', status='Opens', kind_words='Bascule, two leaves', opened='1940', carries_words='Road, foot and bike',
          story='Two 360 tonne steel leaves tip up from the middle to leave ships a 30.5 m gap; at the press of a switch they open fully in about a minute. 246 m between abutments, opened on 14 December 1940. Opens on request with two hours’ notice. On the SA Heritage Register.',
          line=None, osm='birkenhead', span=dict(length=55.5, centre='mid'),
-         model=dict(kind='bascule2', carries='road', width_m=16.2, clearance_m=8.2, deck_m=9.8, span_length_m=55.5, open_width_m=30.5, angle=78, pier_every_m=25, colour='#b5523b'), sources=src('HUB_BIRKENHEAD', 'SAM_BIRKENHEAD', 'SAGOV_BRIDGES')),
+         model=dict(kind='bascule2', carries='road', width_m=16.2, clearance_m=8.2, deck_m=9.8, span_length_m=55.5, open_width_m=30.5, angle=78, pier_every_m=25, colour='#d24a1e'), sources=src('HUB_BIRKENHEAD', 'SAM_BIRKENHEAD', 'SAGOV_BRIDGES')),
     dict(id='tom-diver-derrick-2008', short='Tom ‘Diver’ Derrick Bridge', status='Opens', kind_words='Bascule, one leaf', opened='2008', carries_words='Road (Port River Expressway)',
          story='The Port River Expressway’s road bridge, about 300 m long. Its 58 m opening span weighs about 2,000 tonnes and leaves a 30 m opening for tall ships. 8.6 m clear at the highest tide; it opens at set times on request with 10 minutes’ notice, in step with the rail bridge beside it.',
          line=None, osm='road08', span=dict(length=58, centre=[-34.838263, 138.506862]),
-         model=dict(kind='bascule', carries='road', width_m=22, clearance_m=11.4, deck_m=13.6, span_length_m=58, open_width_m=30, angle=80, pier_every_m=36, approach_m=90, colour='#b5523b'), sources=src('DTEI_FACTS', 'DTEI_STAGE23', 'DTEI_FAQ', 'SAGOV_BRIDGES', 'ABC_OPEN_2008', 'ABC_NAME_2008')),
+         model=dict(kind='bascule', carries='road', width_m=22, clearance_m=11.4, deck_m=13.6, span_length_m=58, open_width_m=30, angle=80, pier_every_m=36, approach_m=90, colour='#d24a1e'), sources=src('DTEI_FACTS', 'DTEI_STAGE23', 'DTEI_FAQ', 'SAGOV_BRIDGES', 'ABC_OPEN_2008', 'ABC_NAME_2008')),
     dict(id='mary-mackillop-2008', short='Mary MacKillop Bridge', status='Opens', kind_words='Bascule, one leaf', opened='2008', carries_words='Rail (freight, dual gauge)',
          story='The single track, dual gauge freight rail bridge beside the road bridge. Its 62 m opening span weighs 1,200 tonnes. It opens together with the road bridge: the two are called the Prexy bridges.',
          line=None, osm='rail08', span=dict(length=62, centre=[-34.837878, 138.506989]),
-         model=dict(kind='bascule', carries='rail', width_m=7, clearance_m=11.4, deck_m=13.4, span_length_m=62, open_width_m=30, angle=80, pier_every_m=32, approach_m=160, colour='#b5523b'), sources=src('DTEI_FACTS', 'DTEI_STAGE23', 'SAGOV_BRIDGES', 'SAM_PORT_U698')),
+         model=dict(kind='bascule', carries='rail', width_m=7, clearance_m=11.4, deck_m=13.4, span_length_m=62, open_width_m=30, angle=80, pier_every_m=32, approach_m=160, colour='#d24a1e'), sources=src('DTEI_FACTS', 'DTEI_STAGE23', 'SAGOV_BRIDGES', 'SAM_PORT_U698')),
 ]
 # the OSM lines (bridge ways' farthest ends; one carriageway each where there are two)
 d = json.load(open(f'{B}/raw/osm_bridges.json'))
